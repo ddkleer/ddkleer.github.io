@@ -33,11 +33,7 @@ results suggest that consequences of far-right success extend to the legislative
 who respond to escalation risks with increased vigilance</p>
   </details>
 
-- **De Kleer, Dirck**, and Alonso Román Amarales. "Does Far-Right Success Increase Hate Crimes? Evidence from U.S. House Elections (2006–2022)." (draft upon request)
-
-  <details class="abstract"><summary>Abstract</summary>
-  <p>Far-right actors increasingly win elections across democracies, yet little is known about the behavioral consequences of their electoral victories. We argue that their electoral victories increase the visibility and perceived legitimacy of exclusionary views. This lowers the social costs of acting on pre-existing prejudice, leading to increased hostility toward minority groups even in the absence of local policy change. We test this argument using a sharp regression discontinuity design around close U.S. House elections between 2006 and 2022. We find that the electoral victory of far-right Republican candidates increases reported hate crimes targeting LGBTQ+ persons in their districts. Additional analyses of media coverage, campaign communications, and survey data show that victors receive sustained public attention and prominently emphasize anti-LGBTQ+ positions. We do not find evidence of changes in mass attitudes toward minorities. Our findings demonstrate that electoral victories, by themselves, can have important behavioural consequences, independent of policy implementation.</p>
-  </details>
+- **De Kleer, Dirck**, and Alonso Román Amarales. "Does Far-Right Success Increase Hate Crimes? Evidence from U.S. House Elections (2006–2022)."
 
 ---
 
