@@ -9,28 +9,63 @@
 
 <style>
   /* --- 90s retro look (was: Inter + grey #f2f2f4 + navy links) --- */
-  /* White background (overrides theme's off-white) */
+  /* White page, narrow centered column */
   html {
     background: #ffffff !important;
     font-family: 'Times New Roman', Times, Georgia, serif;
+    max-width: 720px;
   }
   p, li, blockquote, td, th, a, h1, h2, h3, h4, h5, h6 {
     font-family: 'Times New Roman', Times, Georgia, serif;
   }
   p, li, blockquote, td, th {
-    font-size: 15px;
+    font-size: 16px;
   }
-  /* Headings only a touch bigger than body text (theme sizes them ~22px) */
+  /* Big bold browser-default style headings, no all-caps */
   h1, h2, h3, h4, h5, h6 {
-    font-size: 17px;
+    text-transform: none;
+    font-weight: bold;
+    margin-top: 1.6em;
+    margin-bottom: 0.5em;
+  }
+  h1 { font-size: 28px; }
+  h2 { font-size: 22px; }
+  h3, h4, h5, h6 { font-size: 18px; }
+
+  /* Top nav: [ Home | Research | CV | Teaching ] over an etched rule */
+  .nav90 {
+    text-align: center;
+    padding: 0.8em 0 0.6em;
+    border-bottom: 1px solid #808080;
+    box-shadow: 0 1px 0 #ffffff;
+  }
+  .nav90, .nav90 a {
+    font-size: 16px;
+  }
+
+  /* Footer: etched rule, small centered text */
+  .footer90 {
+    text-align: center;
+    margin: 3em 0 2em;
+    padding-top: 0.8em;
+    border-top: 1px solid #808080;
+    box-shadow: inset 0 1px 0 #ffffff;
+  }
+  .footer90 p, .footer90 a {
+    font-size: 13px;
+    text-align: center;
+    margin: 0.2em 0;
   }
   /* Comfortable line spacing */
   p, li, blockquote {
     line-height: 1.6;
   }
-  /* Remove the horizontal divider lines */
+  /* Thin gray section dividers, matching the nav and footer lines */
   hr {
-    display: none;
+    border: none;
+    border-top: 1px solid #808080;
+    height: 0;
+    margin: 2em 0;
   }
   /* Tighter spacing between bullet points */
   li {
@@ -71,7 +106,7 @@
   }
   .home-photo > img {
     width: 100%;
-    border: 2px solid #808080;
+    border: 3px ridge #e0e0e0;
     display: block;
   }
   .photo-name {
