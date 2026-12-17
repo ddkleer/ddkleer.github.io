@@ -1,4 +1,45 @@
 ---
 ---
 
-@import "minimal-light";
+@import "jekyll-theme-minimal";
+
+/* A bit wider than Minimal's default (860px page, 500px text column) */
+@media screen and (min-width: 1041px) {
+  .wrapper { width: 1000px; }
+  section { width: 640px; }
+}
+
+/* Round sidebar photo, cropped to a square around the face */
+header img {
+  width: 200px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: 50% 50%;
+  border-radius: 50%;
+}
+
+/* Keep the sidebar photo small on phones so content isn't pushed down */
+@media screen and (max-width: 720px) {
+  header img { max-width: 140px; }
+}
+
+/* Page links in the sidebar */
+.site-nav a {
+  display: block;
+  margin: 0 0 6px;
+  font-weight: bold;
+}
+
+/* Research page: collapsible abstracts under each paper */
+details.abstract {
+  margin: 0.3em 0 0.8em;
+}
+details.abstract > summary {
+  cursor: pointer;
+  font-size: 13px;
+  color: #267CB9;
+}
+details.abstract > p {
+  font-size: 13px;
+  margin: 0.4em 0 0 1.2em;
+}

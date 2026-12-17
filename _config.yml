@@ -1,4 +1,4 @@
-title: "HOME"
+title: "Dirck de Kleer"
 
 # Author information
 author:
@@ -6,6 +6,7 @@ author:
 
 # Site description (used by jekyll-seo-tag)
 description: "PhD Candidate in Social and Political Science at Bocconi University. Research on far-right politics, hate crimes, and legislative behavior."
+logo: assets/img/profile-headshot.jpg
 
 # Links
 google_scholar: https://scholar.google.nl/citations?user=0wlZMiUAAAAJ&hl=en&oi=ao
@@ -15,7 +16,7 @@ cv_link: assets/files/cv_dekleer-2026-04-16.pdf
 google_analytics: G-KPBZWJ30ZY
 
 # Theme
-theme: jekyll-theme-low
+theme: jekyll-theme-minimal
 
 # Navigation controls
 show_archive: false
