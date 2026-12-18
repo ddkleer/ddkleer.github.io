@@ -5,7 +5,7 @@ layout: page
 <div>
     <p>I'm a PhD Candidate in Social and Political Science at <a href="https://www.unibocconi.it/en/programs/phd/phd-social-and-political-science">Bocconi University</a> in Milan. During the 2023/24 academic year, I was a visiting PhD student at <a href="https://icea.spia.princeton.edu/">Princeton University</a> and the <a href="https://www.lse.ac.uk/government">London School of Economics</a>. </p>
     <p> My research focuses on political behavior and public opinion in Western Europe, and sometimes beyond. Most of my current work examines the consequences of far-right parties' and politicians' increased visibility and success.</p>
-    <p> In other work, I meta-analyze experimental evidence on the effects of elite cues and study changing party electorates in Western Europe. I am also interested in compiling unconventional data sets that increase our understanding of political behavior. For example: I have assembled a new dataset with close to 800,000 speeches from parliamentary committee debates in the Netherlands (forthcoming). My research has been published in the <a href="https://www.cambridge.org/core/journals/british-journal-of-political-science">British Journal of Political Science</a>.</p>
+    <p> In other work, I meta-analyze experimental evidence on the effects of elite cues. I am also interested in compiling unconventional data sets that increase our understanding of political behavior. For example: I have assembled a new dataset with close to 800,000 speeches from parliamentary committee debates in the Netherlands (forthcoming). My research has been published in the <a href="https://www.cambridge.org/core/journals/british-journal-of-political-science">British Journal of Political Science</a>.</p>
 </div>
 
 ---
@@ -40,16 +40,10 @@ results suggest that consequences of far-right success extend to the legislative
 who respond to escalation risks with increased vigilance</p>
   </details>
 
-- **De Kleer, Dirck**, and Alonso Román Amarales. "Does Far-Right Success Increase Hate Crimes? Evidence from U.S. House Elections (2006–2022)."
+- **De Kleer, Dirck**, and Alonso Román Amarales. "Far-Right Election Victories and Hate Crimes."
 
 ### Work in Progress
 
 - The DCDD: The Dutch Committee Debates Dataset. [Data Descriptor]
 
 - The Effect of Far-Right Cues: A Meta-Reanalysis of Randomized Experiments.
-
-- Heterogeneity of Party Electorates in Western Europe.
-
-- Local Dynamics of Collaboration in the Nazi-Occupied Netherlands.
-
-- How Fascist Parties Disrupt Parliamentary Democracy.
