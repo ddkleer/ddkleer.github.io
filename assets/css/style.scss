@@ -49,14 +49,23 @@ header img + h1 {
 }
 
 /* Research page: collapsible abstracts under each paper */
+/* Toggle sits at the end of the paper's line; the abstract opens below it */
+li > p:has(+ details.abstract) {
+  display: inline;
+}
 details.abstract {
-  margin: 0.3em 0 0.8em;
+  display: inline;
+  margin-left: 0.4em;
 }
 details.abstract > summary {
+  display: inline;
   cursor: pointer;
   font-size: 13px;
-  color: #267CB9;
+  color: #000;
 }
+details.abstract > summary::before { content: "▸ "; }
+details.abstract[open] > summary::before { content: "▾ "; }
+li:has(> details.abstract) { margin-bottom: 0.8em; }
 details.abstract > p {
   font-size: 13px;
   margin: 0.4em 0 0 1.2em;

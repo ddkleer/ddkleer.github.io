@@ -15,7 +15,7 @@ layout: page
 
 ### Publications
 
-- **De Kleer, Dirck**, Catherine E. De Vries, and Simon van Teutem. "Public Support for Pro-Environment and Environment-Critical Protests." <span style="color: #267CB9; font-weight: bold;">British Journal of Political Science</span>.
+- **De Kleer, Dirck**, Catherine E. De Vries, and Simon van Teutem. "Public Support for Pro-Environment and Environment-Critical Protests." <span style="font-weight: bold;">British Journal of Political Science</span>.
 
   <details class="abstract"><summary>Abstract</summary>
   <p>With environmental protests on the rise, we ask: how do they affect support for pro-environment and environment-critical movements? We answer this question using evidence from two studies—a survey experiment and media content analysis—conducted in the Netherlands, a leading country in the green transition. Our experimental findings reveal an asymmetric bias in public support for protests. For the same protest action, public support is higher for environment-critical movements compared to pro-environment ones. This bias is most pronounced among right-leaning individuals with low education and low trust in science and politics. Our content analysis traces the bias back to newspaper reporting. While attention to protest groups is balanced across tabloid and broadsheet newspapers, tabloid reporting is more negative about pro-environment movements. These results highlight an important aspect of the backlash against environmental policies: a bias against pro-environment movements within parts of the public and media.</p>
