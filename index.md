@@ -42,7 +42,7 @@ who respond to escalation risks with increased vigilance</p>
 
 - **De Kleer, Dirck**, and Alonso Román Amarales. "Far-Right Election Victories and Hate Crimes."
 
-### Work in Progress
+### Selected Work in Progress
 
 - The DCDD: The Dutch Committee Debates Dataset. [Data Descriptor]
 
