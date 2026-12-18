@@ -15,6 +15,14 @@ header h1 a, header p, footer {
   color: #000;
 }
 
+/* Black links; underlined in the main text so they still read as links */
+a, a:hover, a:focus {
+  color: #000;
+}
+section a {
+  text-decoration: underline;
+}
+
 /* Square sidebar photo, cropped around the face */
 header img {
   width: 200px;
